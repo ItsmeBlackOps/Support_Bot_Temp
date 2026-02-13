@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+sqlite-utils
+openai
+faiss-cpu
+numpy
+python-docx
+pypdf
+requests
+python-dotenv
